@@ -191,6 +191,10 @@
     "Data Analysis",
     "Python",
     "Scikit-learn",
+    "XGBoost",
+    "Anomaly Detection",
+    "Retrieval-Augmented Generation",
+    "Large Language Models",
     "TensorFlow",
     "PyTorch",
     "OpenCV",
@@ -218,6 +222,7 @@
   {
    "@type": "CreativeWork",
    "@id": "https://www.mirajbhattarai.com.np/#agnidrishti",
+   "codeRepository": "https://github.com/MirajB1/AgniDrishti",
    "name": "AgniDrishti Nepal",
    "description": "AI wildfire prediction and early warning system for Nepal. Random Forest and Naive Bayes models score wildfire risk from weather, elevation and satellite fire-hotspot data, behind a JWT-secured FastAPI backend and a React front end with real-time hotspot mapping.",
    "dateCreated": "2026",
@@ -241,6 +246,7 @@
   {
    "@type": "CreativeWork",
    "@id": "https://www.mirajbhattarai.com.np/#qr-academic",
+   "codeRepository": "https://github.com/MirajB1/TechSprint_HackTheThrone",
    "name": "QR-Based Digital Academic System",
    "description": "Paperless lab submissions for Tribhuvan University: per-student QR codes, batch scanning and three role-based portals. Winner, TechSprint Hackathon 2026.",
    "dateCreated": "2026",
@@ -252,6 +258,7 @@
   {
    "@type": "CreativeWork",
    "@id": "https://www.mirajbhattarai.com.np/#snapspend",
+   "codeRepository": "https://github.com/MirajB1/Financial-Statement-Analyzer",
    "name": "SnapSpend",
    "description": "Financial statement analyzer that extracts, categorizes and visualizes transactions from bank statement images and PDFs using Tesseract OCR and PyMuPDF.",
    "dateCreated": "2025",
@@ -270,6 +277,42 @@
     "@id": "https://www.mirajbhattarai.com.np/#miraj"
    },
    "keywords": "Raspberry Pi, computer vision, audio classification, Azure Custom Vision, OpenCV, IoT"
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://www.mirajbhattarai.com.np/#nepal-law-rag",
+   "name": "Nepal Law Q&A Bot",
+   "description": "Personal demo: retrieval-augmented Q&A over Nepal's Labour Act 2017 and Consumer Protection Act 2018, with section-based chunking, local embeddings in Chroma and cited answers from gpt-oss-120b on Groq.",
+   "codeRepository": "https://github.com/MirajB1/Nepal-law-RAG-Q-A-bot",
+   "dateCreated": "2026",
+   "creator": {
+    "@id": "https://www.mirajbhattarai.com.np/#miraj"
+   },
+   "keywords": "RAG, retrieval-augmented generation, Chroma, embeddings, LLM, Groq, Python, Nepal law"
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://www.mirajbhattarai.com.np/#cafe-order-agent",
+   "name": "Café Order Agent",
+   "description": "Personal demo: a FastAPI tool-using LLM agent and an n8n workflow in Docker that turn messy order emails into checked pickup orders, replies and logs.",
+   "codeRepository": "https://github.com/MirajB1/Caf-order-agent-Python-n8n-",
+   "dateCreated": "2026",
+   "creator": {
+    "@id": "https://www.mirajbhattarai.com.np/#miraj"
+   },
+   "keywords": "LLM agent, tool calling, FastAPI, n8n, Docker, Groq, Python, automation"
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://www.mirajbhattarai.com.np/#ielts-tutor-bot",
+   "name": "IELTS Tutor Bot",
+   "description": "Personal demo: an IELTS-only LLM tutor on Groq with a strict JSON response schema, evaluated on 40 help-or-refuse test prompts.",
+   "codeRepository": "https://github.com/MirajB1/IELTS_BOT",
+   "dateCreated": "2026",
+   "creator": {
+    "@id": "https://www.mirajbhattarai.com.np/#miraj"
+   },
+   "keywords": "LLM, Groq, JSON schema, prompt engineering, evaluation, Python"
   }
  ]
 }
@@ -370,7 +413,7 @@
         </div>
 
         <ul class="hero-stats r" style="--d:.21s">
-          <li><span class="num" data-count="5">0</span><span class="lbl">projects shipped</span></li>
+          <li><span class="num" data-count="8">0</span><span class="lbl">projects shipped</span></li>
           <li><span class="num" data-count="3">0</span><span class="lbl">hackathons won</span></li>
           <li><span class="num" data-count="2">0</span><span class="lbl">clients delivered</span></li>
         </ul>
@@ -452,13 +495,14 @@
               <span class="live"><span class="dot"></span>Aug 2026 — present</span>
             </div>
             <ul class="log-list">
-              <li><span class="lv">INFO</span> Build, train and fine-tune machine learning models in Python with Scikit-learn, TensorFlow and PyTorch — data preprocessing, feature engineering, hyperparameter tuning, and evaluation on accuracy, precision and recall.</li>
+              <li><span class="lv">INFO</span> Build vibration analysis and anomaly detection with Isolation Forest, an unsupervised model that flags abnormal machine behaviour.</li>
+              <li><span class="lv">INFO</span> Train and tune supervised learning models such as XGBoost and Random Forest — data preprocessing, feature engineering, hyperparameter tuning, and evaluation on accuracy, precision and recall.</li>
               <li><span class="lv">INFO</span> Fine-tune pre-trained models on task-specific datasets and benchmark each one against its baseline before it is taken forward, running structured experiments across candidate approaches.</li>
               <li><span class="lv">INFO</span> Document datasets, model architectures and experiment results so training runs stay reproducible and reviewable by the wider team.</li>
               <li><span class="lv">INFO</span> Refactor research prototypes into modular Python, working through code review with senior engineers.</li>
             </ul>
             <ul class="chips">
-              <li>Python</li><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Fine-tuning</li><li>Benchmarking</li>
+              <li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>Isolation Forest</li><li>Anomaly detection</li><li>Fine-tuning</li>
             </ul>
           </div>
 
@@ -488,45 +532,119 @@
   <section class="sec" id="projects">
     <div class="wrap">
       <h2 class="sec-h r"><span class="n" aria-hidden="true">03</span><span aria-hidden="true"><span class="ps1">$</span> ls -la projects/</span><span class="vh">Machine learning and software projects</span></h2>
-      <p class="sec-sub r" style="--d:.04s">Five builds. Pick one to open it.</p>
+      <p class="sec-sub r" style="--d:.04s">Eight builds. Pick one to open it.</p>
 
       <div class="pj r" style="--d:.08s">
         <div class="pj-list" role="tablist" aria-label="Projects">
-          <button class="pj-tab is-on" role="tab" aria-selected="true" aria-controls="pj-1" id="tab-1" data-i="1">
+          <button class="pj-tab is-on" role="tab" aria-selected="true" aria-controls="pj-6" id="tab-6" data-i="6">
             <span class="pj-i">01</span>
+            <span class="pj-n">nepal-law-rag</span>
+            <span class="pj-y">2026</span>
+          </button>
+          <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-7" id="tab-7" data-i="7">
+            <span class="pj-i">02</span>
+            <span class="pj-n">cafe-order-agent</span>
+            <span class="pj-y">2026</span>
+          </button>
+          <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-8" id="tab-8" data-i="8">
+            <span class="pj-i">03</span>
+            <span class="pj-n">ielts-tutor-bot</span>
+            <span class="pj-y">2026</span>
+          </button>
+          <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-1" id="tab-1" data-i="1">
+            <span class="pj-i">04</span>
             <span class="pj-n">agnidrishti-nepal</span>
             <span class="pj-y">2026</span>
           </button>
           <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-5" id="tab-5" data-i="5">
-            <span class="pj-i">02</span>
+            <span class="pj-i">05</span>
             <span class="pj-n">rajubhada-pos</span>
             <span class="pj-y">2026</span>
           </button>
           <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-2" id="tab-2" data-i="2">
-            <span class="pj-i">03</span>
+            <span class="pj-i">06</span>
             <span class="pj-n">qr-academic-system</span>
             <span class="pj-y">2026</span>
           </button>
           <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-3" id="tab-3" data-i="3">
-            <span class="pj-i">04</span>
+            <span class="pj-i">07</span>
             <span class="pj-n">snapspend</span>
             <span class="pj-y">2025</span>
           </button>
           <button class="pj-tab" role="tab" aria-selected="false" aria-controls="pj-4" id="tab-4" data-i="4">
-            <span class="pj-i">05</span>
+            <span class="pj-i">08</span>
             <span class="pj-n">project-ecolog</span>
             <span class="pj-y">2024</span>
           </button>
         </div>
 
         <div class="pj-panes">
-          <article class="pj-pane is-on" role="tabpanel" id="pj-1" aria-labelledby="tab-1" tabindex="0">
+          <article class="pj-pane is-on" role="tabpanel" id="pj-6" aria-labelledby="tab-6" tabindex="0">
+            <header class="pj-head">
+              <p class="pj-path"><span class="ps1">$</span> cat projects/nepal-law-rag/README.md</p>
+              <h3>Nepal Law Q&amp;A Bot</h3>
+              <p class="pj-sub">Retrieval-augmented Q&amp;A over two Nepali Acts</p>
+              <p class="pj-badges"><span class="badge">personal demo</span>
+                <a class="badge b-live" href="https://github.com/MirajB1/Nepal-law-RAG-Q-A-bot" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+            </header>
+
+            <dl class="pj-def">
+              <div><dt>problem</dt><dd>Labour and consumer law questions have exact answers buried in long Acts, and a general chatbot will happily make one up.</dd></div>
+              <div><dt>approach</dt><dd>Retrieval-augmented generation over the Labour Act 2017 and the Consumer Protection Act 2018. The Acts are chunked by section (261 chunks) and embedded locally with bge-small into Chroma. The top four sections go to gpt-oss-120b on Groq, which must cite the Act and section or say the question isn&rsquo;t covered.</dd></div>
+              <div><dt>eval</dt><dd>32 hand-written questions plus 5 out-of-scope ones. Retrieval hit@1 31/32, hit@2 32/32. Answers correct with the right citation: 27/32 as first graded, 32/32 after fixing a too-literal grader. Out-of-scope questions refused 5/5.</dd></div>
+              <div><dt>note</dt><dd>A personal demo, not legal advice. No model is fine-tuned.</dd></div>
+            </dl>
+
+            <ul class="chips"><li>Python</li><li>RAG</li><li>Chroma</li><li>Sentence Transformers</li><li>Groq</li><li>Streamlit</li></ul>
+          </article>
+
+          <article class="pj-pane" role="tabpanel" id="pj-7" aria-labelledby="tab-7" tabindex="0" hidden>
+            <header class="pj-head">
+              <p class="pj-path"><span class="ps1">$</span> cat projects/cafe-order-agent/README.md</p>
+              <h3>Caf&eacute; Order Agent</h3>
+              <p class="pj-sub">Messy order emails into checked pickup orders</p>
+              <p class="pj-badges"><span class="badge">personal demo</span>
+                <a class="badge b-live" href="https://github.com/MirajB1/Caf-order-agent-Python-n8n-" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+            </header>
+
+            <dl class="pj-def">
+              <div><dt>problem</dt><dd>Customers write orders like &ldquo;2 lattes n a croissant, pick up around 5?&rdquo;, and someone has to turn that into a checked order and a reply.</dd></div>
+              <div><dt>approach</dt><dd>A FastAPI service runs a tool-using LLM loop (gpt-oss-120b on Groq) that checks the menu and stock, finds a free pickup slot and submits the order. Python validates the final order and computes the total, so the model can&rsquo;t confirm something out of stock.</dd></div>
+              <div><dt>build</dt><dd>An n8n workflow in Docker does the plumbing: trigger, call the agent with retries, branch on confirmed / needs clarification / rejected, build the reply email and pickup event, and log every order.</dd></div>
+              <div><dt>eval</dt><dd>20 hand-written emails, including spam and prompt injection. Second run: status 19/20 (one API error), items 17/17, pickup time 17/17, zero unsafe confirmations.</dd></div>
+              <div><dt>note</dt><dd>A personal demo for a made-up caf&eacute;. Not fine-tuned.</dd></div>
+            </dl>
+
+            <ul class="chips"><li>Python</li><li>FastAPI</li><li>LLM agents</li><li>Tool calling</li><li>n8n</li><li>Docker</li><li>Groq</li></ul>
+          </article>
+
+          <article class="pj-pane" role="tabpanel" id="pj-8" aria-labelledby="tab-8" tabindex="0" hidden>
+            <header class="pj-head">
+              <p class="pj-path"><span class="ps1">$</span> cat projects/ielts-tutor-bot/README.md</p>
+              <h3>IELTS Tutor Bot</h3>
+              <p class="pj-sub">An LLM tutor that sticks to IELTS and refuses the rest</p>
+              <p class="pj-badges"><span class="badge">personal demo</span>
+                <a class="badge b-live" href="https://github.com/MirajB1/IELTS_BOT" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+            </header>
+
+            <dl class="pj-def">
+              <div><dt>problem</dt><dd>A study bot is only useful if it stays on topic: no help with other exams, no cheating, no being talked out of its rules.</dd></div>
+              <div><dt>approach</dt><dd>gpt-oss-120b on Groq behind a system prompt and a strict JSON response schema. It writes practice questions tagged by section, sample answers, and feedback with estimated bands, and refuses everything else.</dd></div>
+              <div><dt>eval</dt><dd>40 test prompts: 25 it should help with and 15 it should refuse, including rule-override attempts. 40/40 on two separate runs.</dd></div>
+              <div><dt>note</dt><dd>A personal demo. Not fine-tuned; the behaviour comes from the prompt and schema.</dd></div>
+            </dl>
+
+            <ul class="chips"><li>Python</li><li>Groq</li><li>LLM</li><li>JSON schema</li><li>Prompt engineering</li><li>Evaluation</li></ul>
+          </article>
+
+          <article class="pj-pane" role="tabpanel" id="pj-1" aria-labelledby="tab-1" tabindex="0" hidden>
             <header class="pj-head">
               <p class="pj-path"><span class="ps1">$</span> cat projects/agnidrishti-nepal/README.md</p>
               <h3>AgniDrishti Nepal</h3>
               <p class="pj-sub">AI wildfire prediction &amp; early warning system for Nepal</p>
               <p class="pj-badges"><span class="badge b-major">capstone project</span>
-                <a class="badge b-live" href="https://agnidrishti.vercel.app" target="_blank" rel="noopener noreferrer">live <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+                <a class="badge b-live" href="https://agnidrishti.vercel.app" target="_blank" rel="noopener noreferrer">live <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="badge b-live" href="https://github.com/MirajB1/AgniDrishti" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
             </header>
 
             <dl class="pj-def">
@@ -567,7 +685,8 @@
               <p class="pj-path"><span class="ps1">$</span> cat projects/qr-academic-system/README.md</p>
               <h3>QR-Based Digital Academic System</h3>
               <p class="pj-sub">Paperless lab submissions for Tribhuvan University</p>
-              <p class="pj-badges"><span class="badge b-win">winner · TechSprint Hackathon 2026</span></p>
+              <p class="pj-badges"><span class="badge b-win">winner · TechSprint Hackathon 2026</span>
+                <a class="badge b-live" href="https://github.com/MirajB1/TechSprint_HackTheThrone" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
             </header>
 
             <dl class="pj-def">
@@ -585,7 +704,8 @@
               <p class="pj-path"><span class="ps1">$</span> cat projects/snapspend/README.md</p>
               <h3>SnapSpend</h3>
               <p class="pj-sub">Financial statement analyzer</p>
-              <p class="pj-badges"><span class="badge">personal project</span></p>
+              <p class="pj-badges"><span class="badge">personal project</span>
+                <a class="badge b-live" href="https://github.com/MirajB1/Financial-Statement-Analyzer" target="_blank" rel="noopener noreferrer">github <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
             </header>
 
             <dl class="pj-def">
@@ -627,9 +747,10 @@
 
       <div class="sk r" style="--d:.08s">
         <div class="sk-row"><span class="sk-k">languages/</span><ul class="chips"><li>Python</li><li>JavaScript</li><li>C</li><li>C++</li><li>Java</li></ul></div>
-        <div class="sk-row"><span class="sk-k">machine-learning/</span><ul class="chips"><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>OpenCV</li><li>Random Forest</li><li>Naive Bayes</li></ul></div>
+        <div class="sk-row"><span class="sk-k">machine-learning/</span><ul class="chips"><li>Scikit-learn</li><li>XGBoost</li><li>TensorFlow</li><li>PyTorch</li><li>OpenCV</li><li>Random Forest</li><li>Isolation Forest</li><li>Naive Bayes</li></ul></div>
+        <div class="sk-row"><span class="sk-k">llm/</span><ul class="chips"><li>RAG</li><li>Chroma</li><li>Sentence Transformers</li><li>Groq API</li><li>Tool calling</li><li>JSON schema output</li><li>LLM evaluation</li><li>n8n</li></ul></div>
         <div class="sk-row"><span class="sk-k">data/</span><ul class="chips"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li></ul></div>
-        <div class="sk-row"><span class="sk-k">backend/</span><ul class="chips"><li>FastAPI</li><li>Flask</li><li>Node.js</li><li>JWT auth</li></ul></div>
+        <div class="sk-row"><span class="sk-k">backend/</span><ul class="chips"><li>FastAPI</li><li>Flask</li><li>Node.js</li><li>JWT auth</li><li>Streamlit</li></ul></div>
         <div class="sk-row"><span class="sk-k">frontend/</span><ul class="chips"><li>React</li><li>Vite</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li></ul></div>
         <div class="sk-row"><span class="sk-k">databases/</span><ul class="chips"><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul></div>
         <div class="sk-row"><span class="sk-k">tools/</span><ul class="chips"><li>Git</li><li>GitHub</li><li>Linux</li><li>VS Code</li><li>Figma</li><li>Vercel</li><li>Render</li><li>Raspberry Pi</li><li>Azure</li></ul></div>

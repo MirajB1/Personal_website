@@ -10,26 +10,29 @@ CONTACT_LINE_2 = "mirajbhattarai.com.np  |  linkedin.com/in/miraj-bhattarai-1122
 LINKS = {
     "mirajbhattarai7@gmail.com": "mailto:mirajbhattarai7@gmail.com",
     "mirajbhattarai.com.np": "https://www.mirajbhattarai.com.np",
+    "github.com/MirajB1/Nepal-law-RAG-Q-A-bot": "https://github.com/MirajB1/Nepal-law-RAG-Q-A-bot",
+    "github.com/MirajB1/Caf-order-agent-Python-n8n-": "https://github.com/MirajB1/Caf-order-agent-Python-n8n-",
+    "github.com/MirajB1/IELTS_BOT": "https://github.com/MirajB1/IELTS_BOT",
+    "github.com/MirajB1/Financial-Statement-Analyzer": "https://github.com/MirajB1/Financial-Statement-Analyzer",
     "linkedin.com/in/miraj-bhattarai-1122b6265": "https://www.linkedin.com/in/miraj-bhattarai-1122b6265/",
     "github.com/MirajB1": "https://github.com/MirajB1",
 }
 
 SUMMARY = (
-    "Associate Machine Learning Engineer at Techkey Technology and freelance full-stack developer with a "
-    "year of delivering client web applications end to end. Trains models in Python and builds the REST "
-    "APIs and interfaces around them. Multi-hackathon winner, experienced across the whole workflow: "
-    "preprocessing, feature engineering, training and evaluation, API development and deployment."
+    "Associate Machine Learning Engineer at Techkey Technology and freelance full-stack developer. Trains supervised "
+    "and unsupervised models in Python, builds evaluated LLM applications (RAG, tool-using agents) and ships the "
+    "REST APIs around them. Multi-hackathon winner."
 )
 
 SKILLS = [
     ("Languages", "Python, JavaScript, SQL, C, C++, Java"),
-    ("Machine Learning and Data", "Scikit-learn, TensorFlow, PyTorch, OpenCV, Random Forest, Naive Bayes, "
-                                  "Regression, Classification, Clustering, Feature Engineering, Model Fine-Tuning, "
-                                  "Model Evaluation and Benchmarking, NumPy, Pandas, Matplotlib, Seaborn, EDA"),
-    ("Web and APIs", "FastAPI, Flask, Node.js, REST APIs, JWT Authentication, React, Vite, HTML5, CSS3, "
-                     "Tailwind CSS"),
-    ("Databases and Tools", "MySQL, SQLite, MongoDB, Git, GitHub, Linux, VS Code, Vercel, Render, "
-                            "Raspberry Pi, Microsoft Azure (Custom Vision, Blob Storage)"),
+    ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Random Forest, Isolation Forest, "
+                                  "Anomaly Detection, Classification, Regression, Feature Engineering, Fine-Tuning, "
+                                  "NumPy, Pandas, Matplotlib, EDA"),
+    ("LLMs and Agents", "RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output, "
+                        "prompt engineering, LLM evaluation, n8n"),
+    ("Web, Data and Tools", "FastAPI, Flask, Node.js, REST APIs, React, Streamlit, MySQL, SQLite, MongoDB, Git, "
+                            "Linux, Vercel, Azure"),
 ]
 
 EXPERIENCE = [
@@ -38,13 +41,11 @@ EXPERIENCE = [
         "org": "Techkey Technology Pvt. Ltd., Kathmandu, Nepal",
         "dates": "Aug 2026 - Present",
         "bullets": [
-            "Build, train and fine-tune machine learning models in Python with Scikit-learn, TensorFlow and "
-            "PyTorch, across data preprocessing, feature engineering, hyperparameter tuning and evaluation on "
-            "accuracy, precision and recall.",
-            "Fine-tune pre-trained models on task-specific datasets and benchmark each one against its baseline "
-            "before it is taken forward, running structured experiments across candidate approaches.",
-            "Document datasets, architectures and results for reproducibility, and refactor prototypes into "
-            "modular Python reviewed by senior engineers.",
+            "Build vibration anomaly detection with Isolation Forest (unsupervised) to flag abnormal machine behaviour.",
+            "Train and tune supervised learning models such as XGBoost and Random Forest, covering preprocessing, "
+            "feature engineering, hyperparameter tuning and evaluation on accuracy, precision and recall.",
+            "Fine-tune pre-trained models and benchmark each against its baseline; document datasets and results "
+            "for reproducibility and refactor prototypes into modular Python reviewed by senior engineers.",
         ],
     },
     {
@@ -52,46 +53,50 @@ EXPERIENCE = [
         "org": "Self-employed, Kathmandu, Nepal",
         "dates": "Nov 2025 - Present",
         "bullets": [
-            "Built and deployed rajubhada.com.np for a utensil retailer in Gaighat: a bilingual public shopfront "
-            "with a point-of-sale and inventory management system behind a login, over a REST API and "
-            "relational database.",
-            "Delivered a full-stack web application for a pest control company in Sydney, Australia, owning "
-            "requirements, database schema, API, interface and deployment, plus fixes and changes after launch.",
+            "Built and deployed rajubhada.com.np for a utensil retailer: a bilingual shopfront with a point-of-sale "
+            "and inventory system behind a login, over a REST API and relational database.",
+            "Delivered a full-stack web app for a pest control company in Sydney: requirements, schema, API, UI, deployment.",
         ],
     },
 ]
 
 PROJECTS = [
     {
-        "title": "AgniDrishti Nepal - AI Wildfire Prediction and Early Warning System",
-        "meta": "Capstone Project  |  2026  |  Live: agnidrishti.vercel.app",
-        "stack": "React, FastAPI, MongoDB, Scikit-learn (Random Forest, Naive Bayes), NASA FIRMS API, OpenWeatherMap API",
+        "title": "Nepal Law Q&A Bot - Retrieval-Augmented Generation (RAG)",
+        "meta": "Personal demo  |  2026  |  github.com/MirajB1/Nepal-law-RAG-Q-A-bot",
+        "stack": "",
         "bullets": [
-            "Built a full-stack platform predicting wildfire risk across Nepal with custom-trained Random Forest "
-            "and Naive Bayes models on weather, elevation and satellite fire-hotspot data, with Vapour Pressure "
-            "Deficit as an engineered feature.",
-            "Developed a JWT-secured FastAPI backend with role-based access, public alerting and automated "
-            "country-wide risk scans over NASA FIRMS, OpenWeatherMap and Open-Elevation.",
+            "RAG bot over Nepal's Labour Act 2017 and Consumer Protection Act 2018: section-based chunking (261 chunks), "
+            "local bge-small embeddings in Chroma, Groq gpt-oss-120b answers that cite Act and section, Streamlit UI.",
+            "32-question eval: retrieval hit@1 31/32, hit@2 32/32; cited answers 32/32 after a grader fix; 5/5 out-of-scope refused.",
         ],
     },
     {
-        "title": "QR-Based Digital Academic System",
-        "meta": "Winner, TechSprint Hackathon 2026  |  React, Vite, Tailwind CSS, Node.js",
+        "title": "Cafe Order Agent - Tool-Using LLM Agent and n8n Automation",
+        "meta": "Personal demo  |  2026  |  github.com/MirajB1/Caf-order-agent-Python-n8n-",
         "stack": "",
         "bullets": [
-            "Built a platform replacing paper-based lab submissions at Tribhuvan University for students, "
-            "teachers and external evaluators, with per-student QR generation, batch scanning and role-based "
-            "portals. Delivered across 201+ commits in a 4-person team.",
+            "FastAPI agent (Groq gpt-oss-120b, tool calling) turning messy order emails into checked pickup orders, "
+            "with Python validating each order and an n8n workflow in Docker handling retries, branching and logging.",
+            "20-email eval incl. spam and prompt injection: status 19/20, items 17/17, pickup time 17/17, 0 unsafe confirmations.",
         ],
     },
     {
-        "title": "Project Ecolog - Forest Fire and Intrusion Detection System",
-        "meta": "Winner, Tech Conclave 2024  |  Python, Raspberry Pi, Azure Custom Vision, OpenCV",
+        "title": "IELTS Tutor Bot - Scoped LLM Assistant",
+        "meta": "Personal demo  |  2026  |  github.com/MirajB1/IELTS_BOT",
         "stack": "",
         "bullets": [
-            "Designed a Raspberry Pi system pairing real-time audio classification (gunshot and smoke) with "
-            "Azure Custom Vision imaging to trigger forest fire hardware alerts and stream live data to a web "
-            "dashboard.",
+            "Built an IELTS-only tutor on Groq with a strict JSON response schema and prompt rules that refuse "
+            "off-topic and rule-override requests; scored 40/40 on a 40-prompt help-or-refuse eval on two runs.",
+        ],
+    },
+    {
+        "title": "SnapSpend - Financial Statement Analyzer (OCR)",
+        "meta": "Personal project  |  2025  |  github.com/MirajB1/Financial-Statement-Analyzer",
+        "stack": "",
+        "bullets": [
+            "Extracts transactions from bank statement images and PDFs with Tesseract OCR and PyMuPDF, categorizes "
+            "them with rules in Pandas, and charts spending in a Flask web app.",
         ],
     },
 ]

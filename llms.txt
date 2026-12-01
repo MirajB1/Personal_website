@@ -17,8 +17,9 @@ collaborations, in Kathmandu or remote.
 ## Current roles
 
 **Associate Machine Learning Engineer**, Techkey Technology Pvt. Ltd., Kathmandu —
-August 2026 to present. Builds, trains and fine-tunes models in Python with Scikit-learn,
-TensorFlow and PyTorch, covering data preprocessing, feature engineering,
+August 2026 to present. Builds vibration analysis and anomaly detection with
+Isolation Forest (unsupervised), and trains and tunes supervised models such as
+XGBoost and Random Forest, covering data preprocessing, feature engineering,
 hyperparameter tuning and evaluation on accuracy, precision and recall. Fine-tunes
 pre-trained models on task-specific datasets and benchmarks each against its
 baseline before it is taken forward. Documents datasets and experiment results for
@@ -34,7 +35,24 @@ database schema, API, interface and deployment.
 
 ## Projects
 
-- **AgniDrishti Nepal** (2026, final year major project) — AI wildfire prediction
+- **Nepal Law Q&A Bot** (2026, personal demo, https://github.com/MirajB1/Nepal-law-RAG-Q-A-bot)
+  — retrieval-augmented Q&A over Nepal's Labour Act 2017 and Consumer Protection
+  Act 2018. Section-based chunking (261 chunks), local bge-small embeddings in
+  Chroma, and answers from gpt-oss-120b on Groq that must cite the Act and section.
+  Eval on 32 hand-written questions: retrieval hit@1 31/32, hit@2 32/32; answers
+  correct with citation 32/32 after a grader fix (27/32 as first graded); 5/5
+  out-of-scope questions refused. Not fine-tuned, not legal advice.
+- **Café Order Agent** (2026, personal demo, https://github.com/MirajB1/Caf-order-agent-Python-n8n-)
+  — a FastAPI tool-using LLM agent (gpt-oss-120b on Groq) that turns messy order
+  emails into checked pickup orders, with an n8n workflow in Docker handling
+  triggers, retries, branching, replies and logging. Python validates every order
+  and computes the total. Eval on 20 hand-written emails, second run: status 19/20
+  (one API error), items 17/17, pickup time 17/17, zero unsafe confirmations.
+- **IELTS Tutor Bot** (2026, personal demo, https://github.com/MirajB1/IELTS_BOT)
+  — an IELTS-only LLM tutor on Groq with a strict JSON response schema that refuses
+  off-topic requests. 40/40 on a 40-prompt help-or-refuse test set, on two runs.
+  Not fine-tuned.
+- **AgniDrishti Nepal** (2026, final year major project, https://github.com/MirajB1/AgniDrishti) — AI wildfire prediction
   and early warning system for Nepal. Custom-trained Random Forest and Naive Bayes
   models score wildfire risk from weather, elevation and satellite fire-hotspot
   data, with Vapour Pressure Deficit as an engineered feature. JWT-secured FastAPI
@@ -48,12 +66,12 @@ database schema, API, interface and deployment.
   a login sits the point-of-sale and inventory management system the shop runs day
   to day. Local SEO built in: geo-tagged for Gaighat, Open Graph and Twitter cards,
   Nepali alongside English.
-- **QR-Based Digital Academic System** (2026, winner of TechSprint Hackathon 2026)
+- **QR-Based Digital Academic System** (2026, winner of TechSprint Hackathon 2026, https://github.com/MirajB1/TechSprint_HackTheThrone)
   — replaced paper lab submissions at Tribhuvan University. Per-student QR codes
   for instant record access, batch scanning for evaluators, and three role-based
   portals with real-time notifications. React, Vite, Tailwind CSS, Node.js.
   201+ team commits.
-- **SnapSpend** (2025) — financial statement analyzer that extracts, categorizes
+- **SnapSpend** (2025, https://github.com/MirajB1/Financial-Statement-Analyzer) — financial statement analyzer that extracts, categorizes
   and visualizes transactions from bank statement images and PDFs. Tesseract OCR
   and PyMuPDF for dual-mode extraction, rule-based categorization, Chart.js
   dashboards. Python, Flask, Pandas.
@@ -66,10 +84,12 @@ database schema, API, interface and deployment.
 ## Skills
 
 Languages: Python, JavaScript, C, C++, Java
-Machine learning: Scikit-learn, TensorFlow, PyTorch, OpenCV, Random Forest, Naive Bayes,
-  model fine-tuning, benchmarking
+Machine learning: Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Random Forest,
+  Isolation Forest, Naive Bayes, anomaly detection, model fine-tuning, benchmarking
+LLMs: RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output,
+  LLM evaluation, n8n
 Data: NumPy, Pandas, Matplotlib, Seaborn
-Backend: FastAPI, Flask, Node.js, JWT authentication
+Backend: FastAPI, Flask, Node.js, JWT authentication, Streamlit
 Frontend: React, Vite, HTML5, CSS3, Tailwind CSS
 Databases: MySQL, SQLite, MongoDB
 Tools: Git, GitHub, Linux, VS Code, Figma, Vercel, Render, Raspberry Pi, Microsoft Azure

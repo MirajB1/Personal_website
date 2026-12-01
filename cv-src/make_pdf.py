@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """ATS-safe CV generator: single column, no tables/text boxes, base-14 font,
 standard headings, text-selectable, contact details in the body."""
-import sys, os
+import sys, os, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from reportlab.lib.pagesizes import LETTER
@@ -121,7 +121,7 @@ def build(path):
         blk = []
         if i: blk.append(Spacer(1, 3.4*SCALE))
         blk.append(LineWithDate(p["title"], "", ls=9.9*SCALE, leading=11.9*SCALE))
-        blk.append(Paragraph(p["meta"], st_org))
+        blk.append(Paragraph(re.sub(r"(github\.com/\S+)", r'<a href="https://\1" color="#333333">\1</a>', p["meta"]), st_org))
         if p.get("stack"): blk.append(Paragraph(p["stack"], st_stack))
         blk.append(Spacer(1, 1.4))
         blk += [bullet(b) for b in p["bullets"]]
