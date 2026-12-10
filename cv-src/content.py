@@ -73,13 +73,13 @@ PROJECTS = [
         ],
     },
     {
-        "title": "Cafe Order Agent - Tool-Using LLM Agent and n8n Automation",
-        "meta": "Personal demo  |  2026  |  github.com/MirajB1/Caf-order-agent-Python-n8n-",
+        "title": "AgniDrishti Nepal - AI Wildfire Prediction and Early Warning System",
+        "meta": "Capstone project  |  2026  |  agnidrishti.vercel.app  |  github.com/MirajB1/AgniDrishti",
         "stack": "",
         "bullets": [
-            "FastAPI agent (Groq gpt-oss-120b, tool calling) turning messy order emails into checked pickup orders, "
-            "with Python validating each order and an n8n workflow in Docker handling retries, branching and logging.",
-            "20-email eval incl. spam and prompt injection: status 19/20, items 17/17, pickup time 17/17, 0 unsafe confirmations.",
+            "Random Forest and Naive Bayes models predicting wildfire risk across Nepal from weather, elevation and NASA FIRMS "
+            "satellite hotspot data, with Vapour Pressure Deficit as an engineered feature.",
+            "JWT-secured FastAPI backend with role-based access, public alerts and automated country-wide risk scans; React front end.",
         ],
     },
     {
@@ -95,7 +95,7 @@ PROJECTS = [
         "meta": "Personal project  |  2025  |  github.com/MirajB1/Financial-Statement-Analyzer",
         "stack": "",
         "bullets": [
-            "Extracts transactions from statement images and PDFs with Tesseract OCR and PyMuPDF; categorizes and charts them in Flask.",
+            "Extracts transactions from statement images and PDFs (Tesseract OCR, PyMuPDF); categorizes and charts them in Flask.",
         ],
     },
 ]
