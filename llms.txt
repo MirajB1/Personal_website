@@ -88,23 +88,23 @@ database schema, API, interface and deployment.
 
 ## Skills
 
-Languages: Python, JavaScript, C, C++, Java
+Languages: Python, JavaScript, C, C++
 Machine learning: Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, computer vision, Random Forest,
   Isolation Forest, Naive Bayes, anomaly detection, model fine-tuning, benchmarking
 LLMs: RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output,
   LLM evaluation, n8n
 Data: NumPy, Pandas, Matplotlib, Seaborn
-Backend: FastAPI, Flask, Node.js, JWT authentication, Streamlit
-Frontend: React, Vite, HTML5, CSS3, Tailwind CSS
-Databases: MySQL, SQLite, MongoDB
-Tools: Git, GitHub, Linux, VS Code, Figma, Vercel, Render, Raspberry Pi, Microsoft Azure
+Backend: FastAPI, Flask, JWT authentication, Streamlit
+Frontend: HTML5, CSS3, Tailwind CSS
+Databases: PostgreSQL, MySQL, SQLite, MongoDB
+Tools: Git, GitHub, Linux, Raspberry Pi, Microsoft Azure
 Spoken: Nepali (native), English (fluent), Hindi (fluent)
 
 ## Education
 
 - B.Sc. Computer Science and Information Technology, Tribhuvan University —
-  Madan Bhandari Memorial College, Kathmandu, 2023 to 2026. CGPA 3.0+ across all
-  semesters, no backlogs.
+  Madan Bhandari Memorial College, Kathmandu, 2023 to 2026. CGPA 3.36, no
+  backlogs.
 - Higher Secondary (NEB, +2 Science), Liverpool International College, Kathmandu,
   2020 to 2022. CGPA 3.01.
 

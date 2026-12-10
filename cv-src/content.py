@@ -25,14 +25,13 @@ SUMMARY = (
 )
 
 SKILLS = [
-    ("Languages", "Python, JavaScript, SQL, C, C++, Java"),
+    ("Languages", "Python, SQL, JavaScript, C, C++"),
     ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Computer Vision, Random Forest, "
                                   "Isolation Forest, Anomaly Detection, Classification, Regression, Feature Engineering, Fine-Tuning, "
                                   "NumPy, Pandas, Matplotlib, EDA"),
     ("LLMs and Agents", "RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output, "
                         "prompt engineering, LLM evaluation, n8n"),
-    ("Web, Data and Tools", "FastAPI, Flask, Node.js, REST APIs, React, Streamlit, MySQL, SQLite, MongoDB, Git, "
-                            "Linux, Vercel, Azure"),
+    ("Web, Data and Tools", "FastAPI, Flask, REST APIs, Streamlit, PostgreSQL, MySQL, SQLite, MongoDB, Git, Linux"),
 ]
 
 EXPERIENCE = [
@@ -79,7 +78,7 @@ PROJECTS = [
         "bullets": [
             "Random Forest and Naive Bayes models predicting wildfire risk across Nepal from weather, elevation and NASA FIRMS "
             "satellite hotspot data, with Vapour Pressure Deficit as an engineered feature.",
-            "JWT-secured FastAPI backend with role-based access, public alerts and automated country-wide risk scans; React front end.",
+            "JWT-secured FastAPI backend with role-based access, public alerts and automated country-wide risk scans.",
         ],
     },
     {
@@ -104,7 +103,7 @@ EDUCATION = [
     {
         "degree": "B.Sc. Computer Science and Information Technology",
         "org": "Tribhuvan University - Madan Bhandari Memorial College, Kathmandu  |  "
-               "CGPA 3.0+ across all semesters, no backlogs",
+               "CGPA 3.36, no backlogs",
         "dates": "2023 - 2026",
         "detail": "",
     },
