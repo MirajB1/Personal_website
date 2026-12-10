@@ -19,15 +19,15 @@ LINKS = {
 }
 
 SUMMARY = (
-    "Associate Machine Learning Engineer at Techkey Technology and freelance full-stack developer. Trains supervised "
-    "and unsupervised models in Python, builds evaluated LLM applications (RAG, tool-using agents) and ships the "
-    "REST APIs around them. Multi-hackathon winner."
+    "Associate Machine Learning Engineer at Techkey Technology and freelance full-stack developer. Builds computer-vision "
+    "monitoring and anomaly detection in production, evaluated LLM applications (RAG, tool-using agents) and the REST "
+    "APIs around them. Multi-hackathon winner."
 )
 
 SKILLS = [
     ("Languages", "Python, JavaScript, SQL, C, C++, Java"),
-    ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Random Forest, Isolation Forest, "
-                                  "Anomaly Detection, Classification, Regression, Feature Engineering, Fine-Tuning, "
+    ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Computer Vision, Random Forest, "
+                                  "Isolation Forest, Anomaly Detection, Classification, Regression, Feature Engineering, Fine-Tuning, "
                                   "NumPy, Pandas, Matplotlib, EDA"),
     ("LLMs and Agents", "RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output, "
                         "prompt engineering, LLM evaluation, n8n"),
@@ -41,11 +41,13 @@ EXPERIENCE = [
         "org": "Techkey Technology Pvt. Ltd., Kathmandu, Nepal",
         "dates": "Aug 2026 - Present",
         "bullets": [
-            "Build vibration anomaly detection with Isolation Forest (unsupervised) to flag abnormal machine behaviour.",
-            "Train and tune supervised learning models such as XGBoost and Random Forest, covering preprocessing, "
-            "feature engineering, hyperparameter tuning and evaluation on accuracy, precision and recall.",
-            "Fine-tune pre-trained models and benchmark each against its baseline; document datasets and results "
-            "for reproducibility and refactor prototypes into modular Python reviewed by senior engineers.",
+            "Built a CCTV computer-vision monitoring system for industries and factories from scratch to production: "
+            "feasibility research, camera and hardware sizing, region-of-interest event detection with OpenCV on plant footage.",
+            "Built the relation model for a cafe camera-monitoring system: turns person detection and tracking events into "
+            "staff-table interactions (order taking, wait and food times), with an item pass and a staff re-check for ID swaps.",
+            "Build vibration anomaly detection with Isolation Forest (unsupervised) and supervised models such as XGBoost and "
+            "Random Forest, with feature engineering, tuning and evaluation on precision and recall.",
+            "Fine-tune pre-trained models, benchmark each against its baseline, and document results for reproducibility.",
         ],
     },
     {
@@ -53,8 +55,7 @@ EXPERIENCE = [
         "org": "Self-employed, Kathmandu, Nepal",
         "dates": "Nov 2025 - Present",
         "bullets": [
-            "Built and deployed rajubhada.com.np for a utensil retailer: a bilingual shopfront with a point-of-sale "
-            "and inventory system behind a login, over a REST API and relational database.",
+            "Built and deployed rajubhada.com.np: a bilingual shopfront with point-of-sale and inventory behind a login, on a REST API.",
             "Delivered a full-stack web app for a pest control company in Sydney: requirements, schema, API, UI, deployment.",
         ],
     },
@@ -86,8 +87,7 @@ PROJECTS = [
         "meta": "Personal demo  |  2026  |  github.com/MirajB1/IELTS_BOT",
         "stack": "",
         "bullets": [
-            "Built an IELTS-only tutor on Groq with a strict JSON response schema and prompt rules that refuse "
-            "off-topic and rule-override requests; scored 40/40 on a 40-prompt help-or-refuse eval on two runs.",
+            "IELTS-only tutor on Groq with a strict JSON schema that refuses off-topic requests; 40/40 on a 40-prompt eval, two runs.",
         ],
     },
     {
@@ -95,8 +95,7 @@ PROJECTS = [
         "meta": "Personal project  |  2025  |  github.com/MirajB1/Financial-Statement-Analyzer",
         "stack": "",
         "bullets": [
-            "Extracts transactions from bank statement images and PDFs with Tesseract OCR and PyMuPDF, categorizes "
-            "them with rules in Pandas, and charts spending in a Flask web app.",
+            "Extracts transactions from statement images and PDFs with Tesseract OCR and PyMuPDF; categorizes and charts them in Flask.",
         ],
     },
 ]
