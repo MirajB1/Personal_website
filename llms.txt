@@ -20,7 +20,7 @@ collaborations, in Kathmandu or remote.
 August 2026 to present. Built a CCTV computer-vision monitoring system for
 industries and factories from scratch to production: feasibility research, camera
 and hardware sizing, and region-of-interest event detection with OpenCV on plant
-footage. Built the relation model for a cafe camera-monitoring system, turning
+footage. Built the relation model for a cafe camera-monitoring system using YOLO, turning
 person detection and tracking events into staff-table interactions (order taking,
 wait and food times). Builds vibration analysis and anomaly detection with
 Isolation Forest (unsupervised), and trains and tunes supervised models such as
@@ -89,7 +89,7 @@ database schema, API, interface and deployment.
 ## Skills
 
 Languages: Python, JavaScript, C, C++
-Machine learning: Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, computer vision, Random Forest,
+Machine learning: Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, YOLO, computer vision, Random Forest,
   Isolation Forest, Naive Bayes, anomaly detection, model fine-tuning, benchmarking
 LLMs: RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output,
   LLM evaluation, n8n
@@ -97,7 +97,7 @@ Data: NumPy, Pandas, Matplotlib, Seaborn
 Backend: FastAPI, Flask, JWT authentication, Streamlit
 Frontend: HTML5, CSS3, Tailwind CSS
 Databases: PostgreSQL, MySQL, SQLite, MongoDB
-Tools: Git, GitHub, Linux, Raspberry Pi, Microsoft Azure
+Tools: Git, GitHub, Linux, Docker (basic), Raspberry Pi, Microsoft Azure
 Spoken: Nepali (native), English (fluent), Hindi (fluent)
 
 ## Education

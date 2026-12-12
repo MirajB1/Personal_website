@@ -26,12 +26,12 @@ SUMMARY = (
 
 SKILLS = [
     ("Languages", "Python, SQL, JavaScript, C, C++"),
-    ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, Computer Vision, Random Forest, "
+    ("Machine Learning and Data", "Scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, YOLO, Computer Vision, Random Forest, "
                                   "Isolation Forest, Anomaly Detection, Classification, Regression, Feature Engineering, Fine-Tuning, "
                                   "NumPy, Pandas, Matplotlib, EDA"),
     ("LLMs and Agents", "RAG, Chroma, Sentence Transformers, Groq API, tool calling, JSON schema output, "
                         "prompt engineering, LLM evaluation, n8n"),
-    ("Web, Data and Tools", "FastAPI, Flask, REST APIs, Streamlit, PostgreSQL, MySQL, SQLite, MongoDB, Git, Linux"),
+    ("Web, Data and Tools", "FastAPI, Flask, REST APIs, Streamlit, PostgreSQL, MySQL, SQLite, MongoDB, Git, Linux, Docker (basic)"),
 ]
 
 EXPERIENCE = [
@@ -42,7 +42,7 @@ EXPERIENCE = [
         "bullets": [
             "Built a CCTV computer-vision monitoring system for industries and factories from scratch to production: "
             "feasibility research, camera and hardware sizing, region-of-interest event detection with OpenCV on plant footage.",
-            "Built the relation model for a cafe camera-monitoring system: turns person detection and tracking events into "
+            "Built the relation model for a cafe camera-monitoring system using YOLO: turns person detection and tracking events into "
             "staff-table interactions (order taking, wait and food times), with an item pass and a staff re-check for ID swaps.",
             "Build vibration anomaly detection with Isolation Forest (unsupervised) and supervised models such as XGBoost and "
             "Random Forest, with feature engineering, tuning and evaluation on precision and recall.",
